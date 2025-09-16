@@ -1,0 +1,4 @@
+kind: wasmer.io/App.v0
+name: astro-prod-250916
+owner: lorentzkindewasmer
+package: .
